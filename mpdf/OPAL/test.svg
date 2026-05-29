@@ -1,0 +1,43 @@
+<svg class="text-svg" viewBox="0 0 496 246"
+       xmlns="http://www.w3.org/2000/svg"
+       xmlns:xlink="http://www.w3.org/1999/xlink">
+
+    <defs>
+      <!-- r=145 -->
+      <path id="arc1" d="M 103,11 A 145,145 0 0,0 393,11"/>
+      <!-- r=165 -->
+      <path id="arc2" d="M 83,11  A 165,165 0 0,0 413,11"/>
+      <!-- r=183 -->
+      <path id="arc3" d="M 65,11  A 183,183 0 0,0 431,11"/>
+      <!-- r=201 -->
+      <path id="arc4" d="M 47,11  A 201,201 0 0,0 449,11"/>
+      <!-- r=217 -->
+      <path id="arc5" d="M 31,11  A 217,217 0 0,0 465,11"/>
+    </defs>
+
+    <!-- Year + Award -->
+    <text font-family="Alata, Arial, sans-serif" font-size="15" fill="#0a0e2a" font-weight="bold" text-anchor="middle">
+      <textPath xlink:href="#arc1" startOffset="66.7%">{{YEAR}} LUCIE AWARDS</textPath>
+    </text>
+
+    <!-- Name -->
+    <text font-family="Alata, Arial, sans-serif" font-size="13" fill="#0a0e2a" text-anchor="middle">
+      <textPath xlink:href="#arc2" startOffset="66.7%">{{NAME}}</textPath>
+    </text>
+
+    <!-- Category -->
+    <text font-family="Alata, Arial, sans-serif" font-size="12" fill="#0a0e2a" text-anchor="middle">
+      <textPath xlink:href="#arc3" startOffset="66.7%">{{CATEGORY}}</textPath>
+    </text>
+
+    <!-- Dedication name -->
+    <text font-family="Alata, Arial, sans-serif" font-size="9.5" fill="#0a0e2a" text-anchor="middle">
+      <textPath xlink:href="#arc4" startOffset="66.7%">Presented to {{DEDICATION_NAME}}</textPath>
+    </text>
+
+    <!-- Dedication subline -->
+    <text font-family="Alata, Arial, sans-serif" font-size="9.5" fill="#0a0e2a" text-anchor="middle">
+      <textPath xlink:href="#arc5" startOffset="66.7%">{{DEDICATION_SUBLINE}}</textPath>
+    </text>
+
+  </svg>

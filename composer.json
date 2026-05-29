@@ -1,0 +1,13 @@
+{
+    "name": "cert-app/cert-app",
+    "description": "Standalone certificate generator",
+    "require": {
+        "mpdf/mpdf": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "CertApp\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}

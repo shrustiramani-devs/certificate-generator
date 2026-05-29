@@ -1,0 +1,13 @@
+# Deny direct access to output and tmp
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(output|tmp)/.*$ - [F,L]
+</IfModule>
+
+# PHP settings
+<IfModule mod_php.c>
+  php_value upload_max_filesize 10M
+  php_value post_max_size 12M
+  php_value max_execution_time 300
+  php_value memory_limit 256M
+</IfModule>
